@@ -13,6 +13,14 @@
       <stop offset="0%" stop-color="#8c6d42"/>
       <stop offset="100%" stop-color="#cdb78f"/>
     </linearGradient>
+    <style>
+      .flowPipe { stroke-dasharray: 6 5; animation: pipeRun 3.2s linear infinite; }
+      @keyframes pipeRun { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -44; } }
+      .threshPulse { animation: warnPulse 2.6s ease-in-out infinite; }
+      @keyframes warnPulse { 0%, 100% { stroke-opacity: 0.48; } 50% { stroke-opacity: 1; } }
+      .barBreath { animation: barGlow 4.4s ease-in-out infinite; }
+      @keyframes barGlow { 0%, 100% { opacity: 0.88; } 50% { opacity: 1; } }
+    </style>
   </defs>
 
   <rect width="1200" height="225" rx="12" fill="url(#tbmBg)"/>
@@ -33,7 +41,10 @@
     <rect y="102" width="146" height="32" rx="4" fill="#12212c" stroke="#7fa9a8" stroke-opacity="0.45"/>
     <text x="10" y="122" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">Detached Lining</text>
 
-    <path d="M148 34 H182 M148 76 H182 M148 118 H182" stroke="#7fa9a8" stroke-opacity="0.6" stroke-width="1"/>
+    <path d="M148 34 H182 M148 76 H182 M148 118 H182" stroke="#7fa9a8" stroke-opacity="0.72" stroke-width="1.15" class="flowPipe"/>
+    <circle cy="34" r="2" fill="#cdb78f"><animate attributeName="cx" values="148;182" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cy="76" r="2" fill="#9cc0be"><animate attributeName="cx" values="148;182" dur="2.6s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cy="118" r="2" fill="#cdb78f"><animate attributeName="cx" values="148;182" dur="2.6s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="1.6s" repeatCount="indefinite"/></circle>
 
     <rect x="184" y="18" width="150" height="116" rx="4" fill="#13222d" stroke="#cdb78f" stroke-opacity="0.48"/>
     <text x="259" y="42" text-anchor="middle" fill="#cdb78f" font-family="ui-monospace, Menlo, monospace" font-size="11">3D Corrected Model</text>
@@ -54,23 +65,23 @@
     <!-- Open-Face TBM: 5.20 -> 4.42 (-15.0%, Selected) -->
     <text y="46" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">Open-Face TBM</text>
     <rect x="116" y="35" width="118" height="12" rx="2" fill="#182a35"/>
-    <rect x="116" y="35" width="100" height="12" rx="2" fill="url(#barCeladon)"/>
+    <rect x="116" y="35" width="100" height="12" rx="2" fill="url(#barCeladon)" class="barBreath"/>
     <text x="282" y="45" fill="#9cc0be" font-family="ui-monospace, Menlo, monospace" font-size="10.2">4.42 (-15.0% · Optimal)</text>
 
     <!-- Single-Shield TBM: 6.80 -> 4.08 (-40.0%) -->
     <text y="82" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">Single-Shield</text>
     <rect x="116" y="71" width="154" height="12" rx="2" fill="#182a35"/>
-    <rect x="116" y="71" width="92" height="12" rx="2" fill="url(#barGold)"/>
+    <rect x="116" y="71" width="92" height="12" rx="2" fill="url(#barGold)" class="barBreath"/>
     <text x="282" y="81" fill="#cdb78f" font-family="ui-monospace, Menlo, monospace" font-size="10.2">4.08 (-40.0%)</text>
 
     <!-- Double-Shield TBM: 6.50 -> 2.96 (-54.5%, Eliminated < 4.0) -->
     <text y="118" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">Double-Shield</text>
     <rect x="116" y="107" width="147" height="12" rx="2" fill="#182a35"/>
-    <rect x="116" y="107" width="67" height="12" rx="2" fill="#9e443b"/>
+    <rect x="116" y="107" width="67" height="12" rx="2" fill="#9e443b" class="barBreath"/>
     <text x="282" y="117" fill="#d98982" font-family="ui-monospace, Menlo, monospace" font-size="10.2">2.96 (-54.5% · Eliminated)</text>
 
     <!-- Threshold line at 4.0 (x = 116 + 90.6 = 206.6) -->
-    <line x1="207" y1="28" x2="207" y2="132" stroke="#9e443b" stroke-dasharray="3 3" stroke-width="1"/>
+    <line x1="207" y1="28" x2="207" y2="132" stroke="#c85c52" stroke-dasharray="3 3" stroke-width="1.15" class="threshPulse"/>
     <text x="182" y="144" fill="#9e443b" font-family="ui-monospace, Menlo, monospace" font-size="9">Threshold = 4.0</text>
   </g>
 

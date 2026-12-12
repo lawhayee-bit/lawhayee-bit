@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 26" width="1200" height="26" fill="none">
+  <defs>
+    <linearGradient id="divWave1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7fa9a8" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#4a6f8a" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#9cc0be" stop-opacity="0.72"/>
+      <stop offset="78%" stop-color="#4a6f8a" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7fa9a8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="divWave2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#cdb78f" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#cdb78f" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#cdb78f" stop-opacity="0.68"/>
+      <stop offset="70%" stop-color="#cdb78f" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#cdb78f" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .inkStreamA { stroke-dasharray: 42 18; animation: streamA 11s linear infinite; }
+      .inkStreamB { stroke-dasharray: 24 22; animation: streamB 14s linear infinite; }
+      .crestGlow { animation: crestPulse 4.6s ease-in-out infinite; }
+      @keyframes streamA { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -120; } }
+      @keyframes streamB { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 92; } }
+      @keyframes crestPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <!-- Primary Flowing Celadon Ink Sine Thread -->
+  <path d="M60 13 Q200 5 340 13 T600 13 T860 13 T1140 13" stroke="url(#divWave1)" stroke-width="1.1" class="inkStreamA"/>
+  <!-- Secondary Counter-Flowing Antique Gold Thread -->
+  <path d="M120 13 Q260 21 400 13 T600 13 T800 13 T1080 13" stroke="url(#divWave2)" stroke-width="0.9" class="inkStreamB"/>
+
+  <!-- Central Song Rhombus Ornament -->
+  <g transform="translate(600, 13)" class="crestGlow">
+    <path d="M0 -6 L6 0 L0 6 L-6 0 Z" fill="#0b131b" stroke="#cdb78f" stroke-width="1.1"/>
+    <circle cx="0" cy="0" r="1.8" fill="#9cc0be"/>
+  </g>
+
+  <!-- Drifting Luminous Motes -->
+  <circle cy="13" r="1.4" fill="#cdb78f" opacity="0.85">
+    <animate attributeName="cx" values="180;1020" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.85;0.85;0" keyTimes="0;0.15;0.85;1" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="13" r="1.2" fill="#9cc0be" opacity="0.75">
+    <animate attributeName="cx" values="1020;180" dur="15s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.15;0.85;1" dur="15s" repeatCount="indefinite"/>
+  </circle>
+</svg>
