@@ -204,23 +204,15 @@
     <ellipse cx="480" cy="28" rx="3.9" ry="2.1" fill="#e6bfc9"/>
   </g>
 
-  <!-- Museum Editorial Typography & Muted Vermilion Stone Seal -->
-  <text x="76" y="96" fill="#7fa9a8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="3.6">SHANGHAI UNIVERSITY · UTSEUS · INFORMATION ENGINEERING</text>
+  <!-- Museum Editorial Typography (English Only, No Seal) -->
+  <text x="76" y="102" fill="#7fa9a8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="3.6">SHANGHAI UNIVERSITY · UTSEUS · INFORMATION ENGINEERING</text>
 
-  <text x="74" y="168" fill="#efeae0" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="500" letter-spacing="2">Hengyan Liu</text>
-  <text x="434" y="164" fill="#c7c1b5" font-family="'Songti SC', 'Noto Serif SC', Georgia, serif" font-size="34" letter-spacing="8">刘恒言</text>
+  <text x="74" y="174" fill="#efeae0" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="500" letter-spacing="2.4">Hengyan Liu</text>
 
-  <g transform="translate(592, 132) rotate(-2)">
-    <rect width="34" height="34" rx="2" fill="#9e443b"/>
-    <rect x="2.5" y="2.5" width="29" height="29" stroke="#f2ece1" stroke-opacity="0.72" stroke-width="0.95"/>
-    <text x="17" y="15.5" text-anchor="middle" fill="#f2ece1" font-family="'Songti SC', serif" font-size="11.5" font-weight="bold">恒</text>
-    <text x="17" y="28.5" text-anchor="middle" fill="#f2ece1" font-family="'Songti SC', serif" font-size="11.5" font-weight="bold">言</text>
-  </g>
+  <line x1="76" y1="208" x2="108" y2="208" stroke="#7fa9a8" stroke-width="1.8"/>
+  <text x="120" y="213" fill="#cdb78f" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16.5" letter-spacing="0.4">Refusing the illusion of hindsight — tracing causal textures &amp; rational order beneath the noise.</text>
 
-  <line x1="76" y1="202" x2="108" y2="202" stroke="#7fa9a8" stroke-width="1.8"/>
-  <text x="120" y="207" fill="#cdb78f" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16.5" letter-spacing="0.4">Refusing the illusion of hindsight — tracing causal textures &amp; rational order beneath the noise.</text>
-
-  <text x="76" y="252" fill="#8ea4ae" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.4">CAUSAL WAVELET RISK ML  ·  TBM QUANTITATIVE DECISION  ·  OPTIMIZATION  ·  UNIX &amp; DSP</text>
+  <text x="76" y="256" fill="#8ea4ae" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.4">CAUSAL WAVELET RISK ML  ·  TBM QUANTITATIVE DECISION  ·  OPTIMIZATION  ·  UNIX &amp; DSP</text>
 
   <!-- Quiet Foreground Snow Rim -->
   <path d="M0 345 Q 320 332, 640 344 T 1200 336 L 1200 360 L 0 360 Z" fill="#d9e8ec" fill-opacity="0.14"/>
