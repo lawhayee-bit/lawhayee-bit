@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 232" width="1200" height="232" fill="none">
+  <defs>
+    <linearGradient id="cmBg" x1="0" y1="0" x2="1200" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080e14"/>
+      <stop offset="50%" stop-color="#0f1922"/>
+      <stop offset="100%" stop-color="#080e14"/>
+    </linearGradient>
+    <linearGradient id="barMuted" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2c4454"/>
+      <stop offset="100%" stop-color="#4a6f8a"/>
+    </linearGradient>
+    <linearGradient id="barCeladon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4a6f8a"/>
+      <stop offset="100%" stop-color="#7fa9a8"/>
+    </linearGradient>
+    <linearGradient id="barGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#967749"/>
+      <stop offset="100%" stop-color="#cdb78f"/>
+    </linearGradient>
+    <style>
+      .flowPipe { stroke-dasharray: 6 5; animation: pipeRun 3.2s linear infinite; }
+      @keyframes pipeRun { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -44; } }
+      .barBreath { animation: barGlow 4.4s ease-in-out infinite; }
+      @keyframes barGlow { 0%, 100% { opacity: 0.88; } 50% { opacity: 1; } }
+      .wShort { stroke-dasharray: 180 28; animation: waveSlide 6.5s linear infinite; }
+      .wMid { stroke-dasharray: 210 34; animation: waveSlide 8.5s linear infinite; }
+      .wLong { stroke-dasharray: 240 40; animation: waveSlide 11s linear infinite; }
+      @keyframes waveSlide { from { stroke-dashoffset: 240; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="232" rx="12" fill="url(#cmBg)"/>
+  <rect x="8" y="8" width="1184" height="216" rx="8" stroke="#7fa9a8" stroke-opacity="0.24" stroke-width="1"/>
+
+  <text x="36" y="37" fill="#7fa9a8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.4">FIRST-AUTHOR PAPER · RISKS 2026, 14(6), 129 (CITESCORE Q1) · CAUSAL MULTISCALE WAVELET SPILLOVER (CMWSL)</text>
+
+  <!-- Panel 1: Strict Causal CMWSL Architecture -->
+  <g transform="translate(36, 58)">
+    <text fill="#cdb78f" font-family="Georgia, serif" font-size="13.5">Causal CMWSL Pipeline</text>
+
+    <rect y="18" width="148" height="32" rx="4" fill="#12212c" stroke="#7fa9a8" stroke-opacity="0.45"/>
+    <text x="10" y="38" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.2">HAR Persistence</text>
+
+    <rect y="60" width="148" height="32" rx="4" fill="#12212c" stroke="#7fa9a8" stroke-opacity="0.45"/>
+    <text x="10" y="80" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.2">Symlet-4 Causal SWT</text>
+
+    <rect y="102" width="148" height="32" rx="4" fill="#12212c" stroke="#7fa9a8" stroke-opacity="0.45"/>
+    <text x="10" y="122" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.2">126 Spillover Feats</text>
+
+    <path d="M150 34 H184 M150 76 H184 M150 118 H184" stroke="#7fa9a8" stroke-opacity="0.72" stroke-width="1.15" class="flowPipe"/>
+    <circle cx="150" cy="34" r="2" fill="#cdb78f" opacity="0"><animate attributeName="cx" values="150;184" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="150" cy="76" r="2" fill="#9cc0be" opacity="0"><animate attributeName="cx" values="150;184" dur="2.6s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="150" cy="118" r="2" fill="#cdb78f" opacity="0"><animate attributeName="cx" values="150;184" dur="2.6s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="1.6s" repeatCount="indefinite"/></circle>
+
+    <rect x="186" y="18" width="160" height="116" rx="4" fill="#13222d" stroke="#cdb78f" stroke-opacity="0.48"/>
+    <text x="266" y="42" text-anchor="middle" fill="#cdb78f" font-family="ui-monospace, Menlo, monospace" font-size="10.5">1,260-Day Locked Window</text>
+    <text x="266" y="66" text-anchor="middle" fill="#ece8de" font-family="Georgia, serif" font-style="italic" font-size="12">LightGBM + F2 Logistic</text>
+    <text x="266" y="88" text-anchor="middle" fill="#9cc0be" font-family="ui-monospace, Menlo, monospace" font-size="9.6">S&amp;P 500 · NDX · DJIA</text>
+    <line x1="204" y1="102" x2="328" y2="102" stroke="#7fa9a8" stroke-opacity="0.25"/>
+    <text x="266" y="120" text-anchor="middle" fill="#7fa9a8" font-family="ui-monospace, Menlo, monospace" font-size="9.6">Zero Look-Ahead Leakage</text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="408" y1="52" x2="408" y2="202" stroke="#7fa9a8" stroke-opacity="0.18"/>
+
+  <!-- Panel 2: Empirical Early-Warning PR-AUC Gain -->
+  <g transform="translate(432, 58)">
+    <text fill="#cdb78f" font-family="Georgia, serif" font-size="13.5">Tail-Risk Early Warning (PR-AUC)</text>
+    <text y="16" fill="#82949e" font-family="ui-monospace, Menlo, monospace" font-size="9.5">F2-Optimized Thresholds · 2,513 OOS Dates (2016–2025)</text>
+
+    <!-- HAR Baseline: 0.478 -->
+    <text y="49" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">HAR Baseline</text>
+    <rect x="116" y="38" width="160" height="12" rx="2" fill="#13212b"/>
+    <rect x="116" y="38" width="114" height="12" rx="2" fill="url(#barMuted)" class="barBreath"/>
+    <text x="286" y="48" fill="#8ea4ae" font-family="ui-monospace, Menlo, monospace" font-size="10.5">0.478 (Baseline)</text>
+
+    <!-- CMWSL Public: 0.528 (+10.5%) -->
+    <text y="85" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">CMWSL Public</text>
+    <rect x="116" y="74" width="160" height="12" rx="2" fill="#13212b"/>
+    <rect x="116" y="74" width="132" height="12" rx="2" fill="url(#barCeladon)" class="barBreath"/>
+    <text x="286" y="84" fill="#9cc0be" font-family="ui-monospace, Menlo, monospace" font-size="10.5">0.528 (+10.5%)</text>
+
+    <!-- CMWSL + Macro: 0.593 (+24.1%) -->
+    <text y="121" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">CMWSL + Macro</text>
+    <rect x="116" y="110" width="160" height="12" rx="2" fill="#13212b"/>
+    <rect x="116" y="110" width="154" height="12" rx="2" fill="url(#barGold)" class="barBreath"/>
+    <text x="286" y="120" fill="#cdb78f" font-family="ui-monospace, Menlo, monospace" font-size="10.5">0.593 (+24.1% · Peak)</text>
+
+    <text y="148" fill="#82949e" font-family="ui-monospace, Menlo, monospace" font-size="9.2">Strongest gains under synchronized upper-volatility stress</text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="872" y1="52" x2="872" y2="202" stroke="#7fa9a8" stroke-opacity="0.18"/>
+
+  <!-- Panel 3: Multiscale Symlet-4 Bands & Clark-West Verification -->
+  <g transform="translate(896, 58)">
+    <text fill="#cdb78f" font-family="Georgia, serif" font-size="13.5">Multiscale Spillover &amp; CW Test</text>
+    <text y="16" fill="#82949e" font-family="ui-monospace, Menlo, monospace" font-size="9.5">One-Sided Symlet-4 Decomposition (D1 · D2 · D3)</text>
+
+    <!-- Animated 3-Band Causal Wavelet Curves -->
+    <rect y="26" width="268" height="66" rx="5" fill="#0b141c" stroke="#7fa9a8" stroke-opacity="0.22"/>
+    <path class="wShort" d="M10 42 Q 22 32, 34 42 T 58 42 T 82 42 T 106 42 T 130 42 T 154 42 T 178 42 T 202 42 T 226 42 T 258 42" stroke="#4a6f8a" stroke-width="1.2" fill="none"/>
+    <path class="wMid" d="M10 60 Q 32 47, 54 60 T 98 60 T 142 60 T 186 60 T 230 60 T 258 60" stroke="#7fa9a8" stroke-width="1.45" fill="none"/>
+    <path class="wLong" d="M10 78 Q 52 65, 94 78 T 178 78 T 258 76" stroke="#cdb78f" stroke-width="1.65" fill="none"/>
+
+    <!-- Empirical Verification Metrics -->
+    <g transform="translate(0, 110)" font-family="ui-monospace, Menlo, monospace">
+      <rect width="128" height="38" rx="4" fill="#12212c" stroke="#cdb78f" stroke-opacity="0.38"/>
+      <text x="10" y="16" fill="#cdb78f" font-size="11.5" font-weight="600">CW = 4.83</text>
+      <text x="10" y="31" fill="#8ea4ae" font-size="8.8">p &lt; 0.001 · S&amp;P h=10</text>
+
+      <rect x="140" width="128" height="38" rx="4" fill="#12212c" stroke="#7fa9a8" stroke-opacity="0.38"/>
+      <text x="150" y="16" fill="#9cc0be" font-size="11.5" font-weight="600">5 / 9 Cells</text>
+      <text x="150" y="31" fill="#8ea4ae" font-size="8.8">Significant CW Gains</text>
+    </g>
+  </g>
+</svg>

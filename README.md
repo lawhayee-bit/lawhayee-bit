@@ -22,7 +22,7 @@
 
 ## ✦ Highlights
 
-- **Shanghai University (UTSEUS)**, B.Eng. in Information Engineering · GPA **3.67 / 4.00** · Rank **4 / 149** (top 2.7%)
+- **Shanghai University (UTSEUS)**, B.Eng. in Information Engineering
 - **First-author journal paper** in *Risks* 2026 (**CiteScore Q1 / JCR Q2**) · [DOI](https://doi.org/10.3390/risks14060129) · [Code (`5★`)](https://github.com/lawhayee-bit/volatility-wavelet-spillover)
 - **First-inventor CNIPA patent** on highway tunnel TBM adaptability evaluation (`CN 202611087108.8`)
 - **National Endeavor Scholarship** (top 3%) · **BYD Scholarship** · **Chia Tai Cup National 1st Prize** (top 15) · **2026 MCM Honorable Mention**
@@ -37,7 +37,7 @@
 - **TBM Correction Model**: A Correction Method for TBM Adaptability Evaluation Considering Special Constraints of Highway Tunnels · *CNIPA Patent `CN 202611087108.8`, 1st Inventor*
 
 <p align="center">
-  <img src="assets/tbm-plate.svg" width="100%" alt="Highway Tunnel TBM Adaptability Correction & Sensitivity"/>
+  <img src="assets/cmwsl-plate.svg" width="100%" alt="CMWSL — Causal Multiscale Wavelet Spillover Learning (Risks 2026 Q1)"/>
 </p>
 
 ## ❖ Selected Projects
@@ -88,11 +88,6 @@ graph LR
 
 <p align="center">
   <img src="profile-3d-contrib/profile-season-animate.svg" width="100%" alt="3D Isometric Contribution Landscape"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lawhayee-bit&show_icons=true&include_all_commits=true&bg_color=0b131b&title_color=cdb78f&icon_color=7fa9a8&text_color=dce4e8&border_color=1e323d&border_radius=8" height="165" alt="GitHub Stats"/>&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lawhayee-bit&layout=compact&bg_color=0b131b&title_color=cdb78f&text_color=dce4e8&border_color=1e323d&border_radius=8" height="165" alt="Top Languages"/>
 </p>
 
 <p align="center">
