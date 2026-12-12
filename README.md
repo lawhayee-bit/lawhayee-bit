@@ -84,24 +84,6 @@ graph LR
 
 </details>
 
-## ⟡ GitHub Telemetry & 3D Landscape
-
-<p align="center">
-  <img src="profile-3d-contrib/profile-season-animate.svg" width="100%" alt="3D Isometric Contribution Landscape"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lawhayee-bit/lawhayee-bit/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lawhayee-bit/lawhayee-bit/output/github-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/lawhayee-bit/lawhayee-bit/output/github-snake-dark.svg" alt="Contribution Snake"/>
-  </picture>
-</p>
-
-<p align="center">
-  <img src="assets/ink-divider.svg" width="100%" alt=""/>
-</p>
-
 ## ✿ Beyond the Lab
 
 <p align="center">
@@ -132,6 +114,14 @@ graph LR
 ```
 
 </details>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lawhayee-bit/lawhayee-bit/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lawhayee-bit/lawhayee-bit/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/lawhayee-bit/lawhayee-bit/output/github-snake-dark.svg" alt="Contribution Snake"/>
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://lawhayee-bit.github.io">
