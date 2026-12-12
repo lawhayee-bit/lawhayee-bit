@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 165" width="1200" height="165" fill="none">
+  <defs>
+    <linearGradient id="fSky" x1="0" y1="0" x2="0" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0d11"/>
+      <stop offset="58%" stop-color="#12171f"/>
+      <stop offset="100%" stop-color="#0c1118"/>
+    </linearGradient>
+    <radialGradient id="hearth" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#f8be62" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#d87536" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0c1118" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .bob { animation: boatBob 5s ease-in-out infinite; }
+      .flicker { animation: fireFlicker 3.5s ease-in-out infinite; }
+      @keyframes boatBob {
+        0%, 100% { transform: translate(760px, 118px) rotate(-1deg); }
+        50% { transform: translate(752px, 114px) rotate(1.2deg); }
+      }
+      @keyframes fireFlicker {
+        0%, 100% { opacity: 0.8; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="165" rx="12" fill="url(#fSky)"/>
+  <line x1="0" y1="108" x2="1200" y2="108" stroke="#c3d4e2" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Lakeside Snow Pavilion (湖心雪亭 · 温酒对酌) -->
+  <g transform="translate(360, 108)">
+    <!-- Warm wine hearth glow + lake reflection -->
+    <circle class="flicker" cx="0" cy="-18" r="46" fill="url(#hearth)"/>
+    <ellipse cx="0" cy="18" rx="38" ry="12" fill="url(#hearth)" opacity="0.65"/>
+
+    <!-- Islet & Deck -->
+    <path d="M-46 5 Q0 -4 48 5 Q0 9 -46 5Z" fill="#1b2028"/>
+    <path d="M-42 3 Q0 -4 44 3" stroke="#e8eff6" stroke-opacity="0.72" stroke-width="1.6"/>
+    <rect x="-34" y="-6" width="68" height="4.5" fill="#251d16" stroke="#c8b08a" stroke-opacity="0.42" stroke-width="0.7"/>
+
+    <!-- Cinnabar Columns -->
+    <rect x="-27" y="-38" width="2.6" height="32" fill="#9e392d"/>
+    <rect x="-13" y="-38" width="2.6" height="32" fill="#9e392d"/>
+    <rect x="11" y="-38" width="2.6" height="32" fill="#9e392d"/>
+    <rect x="25" y="-38" width="2.6" height="32" fill="#9e392d"/>
+
+    <!-- Wine Table & Two Seated Drinking Scholars -->
+    <rect x="-8" y="-13" width="16" height="2.2" fill="#2c2017"/>
+    <circle cx="0" cy="-11" r="2" fill="#fcc55c"/>
+    <path d="M-21 -6 Q-18 -19 -13 -6Z" fill="#141210" stroke="#e8c890" stroke-opacity="0.65" stroke-width="0.7"/>
+    <circle cx="-17" cy="-21" r="2.8" fill="#141210"/>
+    <path d="M13 -6 Q18 -19 21 -6Z" fill="#141210" stroke="#e8c890" stroke-opacity="0.65" stroke-width="0.7"/>
+    <circle cx="17" cy="-21" r="2.8" fill="#141210"/>
+    <circle cx="-10" cy="-18" r="1.5" fill="#f7d792"/>
+    <circle cx="10" cy="-18" r="1.5" fill="#f7d792"/>
+
+    <!-- Double-Tiered Snow Roofs -->
+    <path d="M-44 -37 Q-20 -39 0 -52 Q20 -39 44 -37 Q20 -34 0 -35 Q-20 -34 -44 -37Z" fill="#171a20" stroke="#c8b08a" stroke-opacity="0.48" stroke-width="0.8"/>
+    <path d="M-42 -38 Q-20 -41 0 -53 Q20 -41 42 -38" stroke="#eef3f8" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M-28 -50 Q-11 -54 0 -69 Q11 -54 28 -50Z" fill="#171a20" stroke="#c8b08a" stroke-opacity="0.48" stroke-width="0.8"/>
+    <path d="M-26 -51 Q-10 -56 0 -70 Q10 -56 26 -51" stroke="#eef3f8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="0" cy="-72" r="2" fill="#c8b08a"/>
+    <ellipse cx="34" cy="-31" rx="2.2" ry="3.4" fill="#d84635"/>
+  </g>
+
+  <!-- Solitary Ink Skiff (寒江扁舟) -->
+  <g class="bob">
+    <ellipse cx="-24" cy="8" rx="20" ry="7" fill="url(#hearth)" opacity="0.65"/>
+    <path d="M-32 -6 Q-18 6 0 6 Q18 6 30 -5 Q16 0 0 0 Q-16 0 -32 -6Z" fill="#1b1917" stroke="#c8b08a" stroke-opacity="0.5" stroke-width="0.9"/>
+    <path d="M-14 -1 Q-2 -15 10 -1Z" fill="#262320"/>
+    <path d="M-12 -3 Q-2 -15 8 -3" stroke="#eaf0f6" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M14 -2 Q18 -13 21 -2Z" fill="#ece7dc"/>
+    <path d="M11 -12 L17.5 -17 L24 -12Z" fill="#c8b08a"/>
+    <line x1="16" y1="-8" x2="21" y2="9" stroke="#c8b08a" stroke-opacity="0.75" stroke-width="1.2"/>
+    <path d="M-27 -4 L-29 -14 L-25 -14" stroke="#c8b08a" stroke-opacity="0.65" stroke-width="0.85"/>
+    <circle cx="-25" cy="-11.5" r="2.2" fill="#fcc85e"/>
+  </g>
+
+  <!-- Shimmering Lake Ripples & Closing Poetic Colophon -->
+  <g stroke="#c8b08a" stroke-opacity="0.22" stroke-width="1">
+    <line x1="535" y1="126" x2="665" y2="126"/>
+    <line x1="560" y1="136" x2="640" y2="136"/>
+  </g>
+
+  <text x="600" y="64" text-anchor="middle" fill="#c8b08a" font-family="Georgia, 'Songti SC', serif" font-style="italic" font-size="14.5" letter-spacing="1.2">“湖上影子，惟长堤一痕、湖心亭一点、与余舟一芥而已。”</text>
+  <text x="600" y="88" text-anchor="middle" fill="#8b867d" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2">LAWHAYEE-BIT · SHANGHAI · MMXXVI</text>
+
+  <!-- Foreground Snowdrift Curve -->
+  <path d="M0 152 Q 300 144, 600 153 T 1200 147 L 1200 165 L 0 165 Z" fill="#e6ecf2" fill-opacity="0.16"/>
+</svg>
