@@ -1,201 +1,227 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" fill="none">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090b0e"/>
-      <stop offset="52%" stop-color="#11151c"/>
-      <stop offset="100%" stop-color="#0b0d11"/>
+    <linearGradient id="skyInk" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070c11"/>
+      <stop offset="48%" stop-color="#0d1720"/>
+      <stop offset="100%" stop-color="#091118"/>
     </linearGradient>
-    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#eee8db" stop-opacity="0.28"/>
-      <stop offset="55%" stop-color="#c8b08a" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#0b0d11" stop-opacity="0"/>
+    <radialGradient id="celadonMist" cx="0.78" cy="0.26" r="0.52">
+      <stop offset="0%" stop-color="#7fa9a8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#3d5e72" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#080d12" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="mtFar" x1="0" y1="120" x2="0" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2c333d" stop-opacity="0.52"/>
-      <stop offset="100%" stop-color="#0c0e11" stop-opacity="0.05"/>
+    <radialGradient id="moonHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#f2ede2" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#9cc0be" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#080d12" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="kmHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffcf75" stop-opacity="0.62"/>
+      <stop offset="45%" stop-color="#e39242" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#080d12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="kmPaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8803c" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#f3bd69" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#fff0c4" stop-opacity="0.98"/>
     </linearGradient>
-    <linearGradient id="mtMid" x1="0" y1="160" x2="0" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1e242d" stop-opacity="0.82"/>
-      <stop offset="100%" stop-color="#0a0c0f" stop-opacity="0.96"/>
+    <linearGradient id="mtFar" x1="0" y1="90" x2="0" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3e5968" stop-opacity="0.44"/>
+      <stop offset="58%" stop-color="#192833" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#080d12" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="waterfall" x1="0" y1="158" x2="0" y2="310" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#e8eff6" stop-opacity="0.46"/>
-      <stop offset="70%" stop-color="#c8d8e6" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#e8eff6" stop-opacity="0"/>
+    <linearGradient id="mtMid" x1="0" y1="150" x2="0" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#223642" stop-opacity="0.78"/>
+      <stop offset="68%" stop-color="#0e1820" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#070c11" stop-opacity="0.98"/>
     </linearGradient>
-    <linearGradient id="bronzeLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#c8b08a" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#c8b08a" stop-opacity="0.45"/>
-      <stop offset="80%" stop-color="#c8b08a" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#c8b08a" stop-opacity="0"/>
+    <linearGradient id="cliffDark" x1="840" y1="130" x2="1120" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#15232c" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#070c11" stop-opacity="0.98"/>
     </linearGradient>
+    <linearGradient id="goldRule" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#cdb78f" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#7fa9a8" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#cdb78f" stop-opacity="0.48"/>
+      <stop offset="82%" stop-color="#7fa9a8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#cdb78f" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sakuraCloud" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#e8c5cd" stop-opacity="0.36"/>
+      <stop offset="60%" stop-color="#c99aa8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#080d12" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softMist" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="fineMist" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+
+    <!-- Reusable Artisanal Kongming Sky Lantern (孔明灯) -->
+    <g id="kongming">
+      <circle cx="0" cy="2" r="24" fill="url(#kmHalo)"/>
+      <path d="M-8 -10 C -8 -16, 8 -16, 8 -10 L 6 8 C 6 10, -6 10, -6 8 Z" fill="url(#kmPaper)" stroke="#e7b264" stroke-opacity="0.65" stroke-width="0.7"/>
+      <path d="M0 -14 L0 9 M-4 -13 L-3 9 M4 -13 L3 9" stroke="#a65224" stroke-opacity="0.32" stroke-width="0.55"/>
+      <ellipse cx="0" cy="8.5" rx="5.5" ry="1.8" fill="#ffe9ad"/>
+      <circle cx="0" cy="7.5" r="2.2" fill="#ffffff" fill-opacity="0.95"/>
+    </g>
+
     <style>
-      .snow1 { animation: fallSlow 11s linear infinite; }
-      .snow2 { animation: fallMed 8.5s linear infinite; }
-      .petal1 { animation: driftPetal 10s ease-in-out infinite; }
-      .petal2 { animation: driftPetal 13s ease-in-out infinite; animation-delay: -5s; }
-      .crane { animation: glideCrane 16s linear infinite; }
-      .glowPulse { animation: pulseMoon 6s ease-in-out infinite; }
-      @keyframes fallSlow {
-        0% { transform: translate(0px, -25px); opacity: 0; }
-        15% { opacity: 0.78; }
-        85% { opacity: 0.65; }
-        100% { transform: translate(-24px, 345px); opacity: 0; }
+      .flow1 { stroke-dasharray: 18 14; animation: cascadeFlow 3.4s linear infinite; }
+      .flow2 { stroke-dasharray: 12 18; animation: cascadeFlow 4.2s linear infinite; animation-delay: -1.5s; }
+      .mistDrift { animation: mistSway 11s ease-in-out infinite; }
+      .snowA { animation: snowFall 12s linear infinite; }
+      .snowB { animation: snowFall 9.5s linear infinite; animation-delay: -4.2s; }
+      .petalA { animation: petalFloat 11.5s ease-in-out infinite; }
+      .craneGlide { animation: craneMove 18s linear infinite; }
+      .moonBreath { animation: breath 7s ease-in-out infinite; }
+      .km1 { animation: kmRiseA 15s ease-in-out infinite; }
+      .km2 { animation: kmRiseB 19s ease-in-out infinite; animation-delay: -6s; }
+      .km3 { animation: kmRiseA 17s ease-in-out infinite; animation-delay: -11s; }
+      .km4 { animation: kmRiseB 21s ease-in-out infinite; animation-delay: -3s; }
+      .km5 { animation: kmRiseA 16s ease-in-out infinite; animation-delay: -8s; }
+      @keyframes cascadeFlow { from { stroke-dashoffset: 64; } to { stroke-dashoffset: 0; } }
+      @keyframes mistSway { 0%, 100% { transform: translateX(0px); opacity: 0.72; } 50% { transform: translateX(14px); opacity: 0.95; } }
+      @keyframes snowFall { 0% { transform: translate(12px, -22px); opacity: 0; } 15% { opacity: 0.8; } 85% { opacity: 0.65; } 100% { transform: translate(-24px, 375px); opacity: 0; } }
+      @keyframes petalFloat { 0% { transform: translate(35px, -18px) rotate(0deg); opacity: 0; } 18% { opacity: 0.85; } 52% { transform: translate(-48px, 165px) rotate(130deg); opacity: 0.72; } 88% { opacity: 0.52; } 100% { transform: translate(-120px, 365px) rotate(265deg); opacity: 0; } }
+      @keyframes craneMove { 0% { transform: translate(90px, 10px); opacity: 0; } 10% { opacity: 0.86; } 90% { opacity: 0.86; } 100% { transform: translate(-290px, -18px); opacity: 0; } }
+      @keyframes breath { 0%, 100% { opacity: 0.82; } 50% { opacity: 1; } }
+      @keyframes kmRiseA {
+        0% { transform: translate(0px, 95px); opacity: 0; }
+        16% { opacity: 0.92; }
+        50% { transform: translate(16px, -20px); opacity: 0.96; }
+        84% { opacity: 0.85; }
+        100% { transform: translate(-8px, -145px); opacity: 0; }
       }
-      @keyframes fallMed {
-        0% { transform: translate(0px, -20px); opacity: 0; }
-        15% { opacity: 0.85; }
-        85% { opacity: 0.7; }
-        100% { transform: translate(18px, 340px); opacity: 0; }
-      }
-      @keyframes driftPetal {
-        0% { transform: translate(30px, -20px) rotate(0deg); opacity: 0; }
-        15% { opacity: 0.85; }
-        50% { transform: translate(-45px, 150px) rotate(135deg); opacity: 0.75; }
-        85% { opacity: 0.6; }
-        100% { transform: translate(-115px, 330px) rotate(280deg); opacity: 0; }
-      }
-      @keyframes glideCrane {
-        0% { transform: translate(80px, 6px); opacity: 0; }
-        12% { opacity: 0.85; }
-        88% { opacity: 0.85; }
-        100% { transform: translate(-260px, -26px); opacity: 0; }
-      }
-      @keyframes pulseMoon {
-        0%, 100% { opacity: 0.78; }
-        50% { opacity: 1; }
+      @keyframes kmRiseB {
+        0% { transform: translate(0px, 110px); opacity: 0; }
+        18% { opacity: 0.85; }
+        50% { transform: translate(-18px, -10px); opacity: 0.92; }
+        84% { opacity: 0.78; }
+        100% { transform: translate(12px, -155px); opacity: 0; }
       }
     </style>
   </defs>
 
-  <!-- Deep Sumi-Ink Night Background -->
-  <rect width="1200" height="320" rx="14" fill="url(#sky)"/>
-  <rect x="10" y="10" width="1180" height="300" rx="10" stroke="url(#bronzeLine)" stroke-width="1"/>
+  <!-- Midnight Song Celadon-Ink Sky -->
+  <rect width="1200" height="360" rx="14" fill="url(#skyInk)"/>
+  <rect width="1200" height="360" rx="14" fill="url(#celadonMist)"/>
+  <rect x="12" y="12" width="1176" height="336" rx="9" stroke="url(#goldRule)" stroke-width="1"/>
 
-  <!-- Winter Moon & Halo -->
-  <g class="glowPulse">
-    <circle cx="962" cy="86" r="88" fill="url(#moonGlow)"/>
-    <circle cx="962" cy="86" r="24" fill="#eee8db" fill-opacity="0.1" stroke="#c8b08a" stroke-opacity="0.52" stroke-width="1.2"/>
+  <!-- Pale Celadon Winter Moon -->
+  <g class="moonBreath">
+    <circle cx="912" cy="86" r="94" fill="url(#moonHalo)"/>
+    <circle cx="912" cy="86" r="22" fill="#f1ece1" fill-opacity="0.11" stroke="#cdb78f" stroke-opacity="0.54" stroke-width="1.15"/>
   </g>
 
-  <!-- Far Song-Dynasty Sumi Mountain Silhouette -->
-  <path d="M0 245 Q 150 158, 310 212 T 630 182 T 920 142 T 1200 198 L 1200 320 L 0 320 Z" fill="url(#mtFar)"/>
-  <path d="M0 245 Q 150 158, 310 212 T 630 182 T 920 142 T 1200 198" stroke="#dce4ec" stroke-opacity="0.18" stroke-width="1.1"/>
+  <!-- Far Song-Dynasty Mineral-Azurite Mountains -->
+  <path d="M0 256 C 110 206, 210 180, 330 226 C 460 272, 575 190, 710 206 C 825 218, 895 134, 1005 144 C 1090 152, 1150 190, 1200 178 L 1200 360 L 0 360 Z" fill="url(#mtFar)"/>
+  <path d="M0 256 C 110 206, 210 180, 330 226 C 460 272, 575 190, 710 206 C 825 218, 895 134, 1005 144 C 1090 152, 1150 190, 1200 178" stroke="#9cc0be" stroke-opacity="0.24" stroke-width="1"/>
 
-  <!-- Silver-Silk Cliff Waterfall -->
-  <path d="M982 154 L 994 154 L 1003 310 L 973 310 Z" fill="url(#waterfall)"/>
-  <line x1="986" y1="162" x2="984" y2="275" stroke="#eef4fa" stroke-opacity="0.45" stroke-width="1"/>
-  <line x1="991" y1="176" x2="993" y2="292" stroke="#eef4fa" stroke-opacity="0.32" stroke-width="0.9"/>
+  <!-- Rising Kongming Sky Lanterns Positioned in Open Right Sky & Valley (Zero Text Overlap!) -->
+  <g transform="translate(888, 178) scale(0.92)"><use href="#kongming" class="km1"/></g>
+  <g transform="translate(1038, 138) scale(0.76)"><use href="#kongming" class="km2"/></g>
+  <g transform="translate(755, 86) scale(0.56)"><use href="#kongming" class="km3"/></g>
+  <g transform="translate(1132, 182) scale(0.64)"><use href="#kongming" class="km4"/></g>
+  <g transform="translate(954, 128) scale(0.54)"><use href="#kongming" class="km5"/></g>
 
-  <!-- Mid-Ground Mountain & Snow Ridges -->
-  <path d="M0 278 Q 210 226, 420 264 T 820 236 T 1200 258 L 1200 320 L 0 320 Z" fill="url(#mtMid)"/>
-  <path d="M0 278 Q 210 226, 420 264 T 820 236 T 1200 258" stroke="#c8b08a" stroke-opacity="0.28" stroke-width="1"/>
-
-  <!-- Painterly Snow-Pine Silhouettes on Right Flank -->
-  <g opacity="0.72">
-    <line x1="1074" y1="312" x2="1074" y2="214" stroke="#a69170" stroke-opacity="0.55" stroke-width="2"/>
-    <path d="M1074 214 Q1058 230 1046 238 Q1074 232 1102 238 Q1090 230 1074 214Z" fill="#182026" stroke="#dce5ee" stroke-opacity="0.45" stroke-width="0.9"/>
-    <path d="M1074 234 Q1052 252 1038 262 Q1074 255 1110 262 Q1096 252 1074 234Z" fill="#141b20" stroke="#dce5ee" stroke-opacity="0.42" stroke-width="0.9"/>
-    <path d="M1074 256 Q1046 278 1030 288 Q1074 280 1118 288 Q1102 278 1074 256Z" fill="#10161b" stroke="#dce5ee" stroke-opacity="0.38" stroke-width="0.9"/>
-
-    <line x1="1138" y1="312" x2="1138" y2="236" stroke="#a69170" stroke-opacity="0.48" stroke-width="1.6"/>
-    <path d="M1138 236 Q1124 250 1115 256 Q1138 251 1161 256 Q1152 250 1138 236Z" fill="#182026" stroke="#dce5ee" stroke-opacity="0.42" stroke-width="0.85"/>
-    <path d="M1138 254 Q1120 272 1108 280 Q1138 274 1168 280 Q1156 272 1138 254Z" fill="#141b20" stroke="#dce5ee" stroke-opacity="0.38" stroke-width="0.85"/>
-  </g>
-
-  <!-- Overhanging Left Snow-Pine Bough -->
-  <g opacity="0.86">
-    <path d="M0 78 C 52 72, 108 94, 174 82" stroke="#1e1b18" stroke-width="6" stroke-linecap="round"/>
-    <path d="M0 76 C 52 70, 108 92, 172 80" stroke="#eef3f8" stroke-opacity="0.72" stroke-width="2.2" stroke-linecap="round"/>
-    <!-- Radiated Ink Pine Fans -->
-    <g stroke="#b8c9d4" stroke-opacity="0.52" stroke-width="1">
-      <path d="M62 78 L46 62 M62 78 L54 58 M62 78 L62 56 M62 78 L70 58 M62 78 L78 62"/>
-      <path d="M128 87 L112 71 M128 87 L120 67 M128 87 L128 65 M128 87 L136 67 M128 87 L144 71"/>
+  <!-- Soft Translucent Sakura Mist Crown Nestled Behind Upper-Right Cliff (渲染花烟) -->
+  <g opacity="0.88">
+    <ellipse cx="1096" cy="116" rx="76" ry="34" fill="url(#sakuraCloud)" filter="url(#fineMist)"/>
+    <ellipse cx="1142" cy="144" rx="58" ry="26" fill="url(#sakuraCloud)" filter="url(#fineMist)"/>
+    <path d="M1190 180 C 1148 162, 1126 134, 1084 118 M1134 146 C 1108 142, 1082 150, 1058 144 M1112 130 C 1098 112, 1082 100, 1064 98" stroke="#26333c" stroke-width="2.1" stroke-linecap="round"/>
+    <g fill="#ebd0d7" fill-opacity="0.72">
+      <circle cx="1086" cy="117" r="3.2"/><circle cx="1074" cy="121" r="2.6"/><circle cx="1098" cy="112" r="2.8"/>
+      <circle cx="1064" cy="99" r="2.8"/><circle cx="1077" cy="103" r="2.4"/><circle cx="1058" cy="144" r="2.6"/>
+      <circle cx="1116" cy="128" r="3.1"/><circle cx="1132" cy="138" r="2.9"/><circle cx="1146" cy="146" r="2.5"/>
     </g>
-    <ellipse cx="62" cy="64" rx="14" ry="3.2" fill="#f0f4f8" fill-opacity="0.78"/>
-    <ellipse cx="128" cy="73" rx="15" ry="3.4" fill="#f0f4f8" fill-opacity="0.78"/>
-  </g>
-
-  <!-- Overhanging Right Blossoming Sakura Branch -->
-  <g opacity="0.92">
-    <path d="M1200 62 C 1132 58, 1074 88, 1004 72" stroke="#221e1a" stroke-width="5.5" stroke-linecap="round"/>
-    <path d="M1200 62 C 1132 58, 1074 88, 1004 72" stroke="#c8b08a" stroke-opacity="0.45" stroke-width="1"/>
-    <!-- 5-petal Sakura Clusters -->
-    <g transform="translate(1128, 66)">
-      <circle cx="0" cy="-6" r="4.2" fill="#f4ccd6" fill-opacity="0.88"/>
-      <circle cx="6" cy="-2" r="4.2" fill="#f4ccd6" fill-opacity="0.88"/>
-      <circle cx="4" cy="5" r="4.2" fill="#f4ccd6" fill-opacity="0.88"/>
-      <circle cx="-4" cy="5" r="4.2" fill="#f4ccd6" fill-opacity="0.88"/>
-      <circle cx="-6" cy="-2" r="4.2" fill="#f4ccd6" fill-opacity="0.88"/>
-      <circle cx="0" cy="0" r="2.2" fill="#b83b2d"/>
-    </g>
-    <g transform="translate(1066, 78) scale(1.12)">
-      <circle cx="0" cy="-6" r="4.2" fill="#f6d6de" fill-opacity="0.9"/>
-      <circle cx="6" cy="-2" r="4.2" fill="#f6d6de" fill-opacity="0.9"/>
-      <circle cx="4" cy="5" r="4.2" fill="#f6d6de" fill-opacity="0.9"/>
-      <circle cx="-4" cy="5" r="4.2" fill="#f6d6de" fill-opacity="0.9"/>
-      <circle cx="-6" cy="-2" r="4.2" fill="#f6d6de" fill-opacity="0.9"/>
-      <circle cx="0" cy="0" r="2.2" fill="#b83b2d"/>
-    </g>
-    <g transform="translate(1012, 72) scale(0.92)">
-      <circle cx="0" cy="-6" r="4.2" fill="#f2c4d0" fill-opacity="0.88"/>
-      <circle cx="6" cy="-2" r="4.2" fill="#f2c4d0" fill-opacity="0.88"/>
-      <circle cx="4" cy="5" r="4.2" fill="#f2c4d0" fill-opacity="0.88"/>
-      <circle cx="-4" cy="5" r="4.2" fill="#f2c4d0" fill-opacity="0.88"/>
-      <circle cx="-6" cy="-2" r="4.2" fill="#f2c4d0" fill-opacity="0.88"/>
-      <circle cx="0" cy="0" r="2.2" fill="#b83b2d"/>
+    <g fill="#9e443b" fill-opacity="0.75">
+      <circle cx="1086" cy="117" r="0.9"/><circle cx="1064" cy="99" r="0.8"/><circle cx="1116" cy="128" r="0.9"/>
     </g>
   </g>
 
-  <!-- Gliding Red-Crowned Sumi Cranes -->
-  <g class="crane" transform="translate(860, 96)">
-    <path d="M-12 0 Q-2 -2 12 2" stroke="#ece6da" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M-2 0 Q3 -10 11 -8 M-2 0 Q-6 -9 -12 -6" stroke="#ece6da" stroke-width="1.4" stroke-linecap="round"/>
-    <circle cx="-11" cy="-0.4" r="1.4" fill="#b83b2d"/>
-    <g transform="translate(42, 22) scale(0.76)">
-      <path d="M-12 0 Q-2 -2 12 2" stroke="#ece6da" stroke-width="1.5" stroke-linecap="round"/>
-      <path d="M-2 0 Q3 -10 11 -8 M-2 0 Q-6 -9 -12 -6" stroke="#ece6da" stroke-width="1.4" stroke-linecap="round"/>
-      <circle cx="-11" cy="-0.4" r="1.4" fill="#b83b2d"/>
+  <!-- Layered Cliff Fold & Organic Three-Tier Winding Waterfall (三叠云瀑) -->
+  <path d="M845 360 C 862 280, 902 190, 962 158 C 974 174, 968 212, 954 242 C 942 268, 956 312, 938 360 Z" fill="url(#cliffDark)"/>
+  <path d="M982 154 C 1024 168, 1072 204, 1118 264 L 1142 360 L 998 360 C 994 302, 1008 248, 992 210 C 984 190, 978 170, 982 154 Z" fill="url(#cliffDark)"/>
+  <path d="M895 238 Q 926 202, 958 170 M910 284 Q 934 258, 952 230 M1008 192 Q 1036 212, 1068 244" stroke="#7fa9a8" stroke-opacity="0.22" stroke-width="0.95" stroke-linecap="round"/>
+
+  <!-- Winding 3-Tier Silk Waterfall Filaments & Cloud Mist Veils -->
+  <g>
+    <path d="M972 158 C 970 182, 964 202, 966 224 C 968 246, 978 268, 974 296 C 972 316, 968 332, 966 348" stroke="#dce9ee" stroke-opacity="0.22" stroke-width="14" stroke-linecap="round" filter="url(#fineMist)"/>
+    <path class="flow1" d="M970 159 C 968 184, 962 204, 965 226 C 967 248, 976 270, 972 298 C 970 318, 967 334, 965 348" stroke="#eef5f8" stroke-opacity="0.68" stroke-width="1.6" stroke-linecap="round"/>
+    <path class="flow2" d="M975 162 C 974 186, 970 204, 972 228 C 974 251, 982 274, 979 300 C 977 318, 975 334, 973 348" stroke="#c8dfe6" stroke-opacity="0.54" stroke-width="1.25" stroke-linecap="round"/>
+    <path class="flow1" d="M966 232 C 969 254, 972 274, 968 300 C 966 318, 962 332, 960 346" stroke="#9cc0be" stroke-opacity="0.45" stroke-width="1" stroke-linecap="round"/>
+    <g class="mistDrift" filter="url(#softMist)">
+      <ellipse cx="970" cy="224" rx="28" ry="9" fill="#d9e7ec" fill-opacity="0.34"/>
+      <ellipse cx="974" cy="292" rx="34" ry="11" fill="#d9e7ec" fill-opacity="0.32"/>
+      <ellipse cx="968" cy="344" rx="56" ry="15" fill="#e6f0f3" fill-opacity="0.38"/>
     </g>
   </g>
 
-  <!-- Animated Falling Snowflakes & Sakura Petals -->
-  <g class="snow1" fill="#edf2f7">
-    <circle cx="195" cy="0" r="2.1"/><circle cx="440" cy="40" r="1.7"/><circle cx="720" cy="12" r="2.3"/><circle cx="885" cy="55" r="1.8"/><circle cx="1095" cy="24" r="2.0"/>
-  </g>
-  <g class="snow2" fill="#ffffff">
-    <circle cx="95" cy="22" r="1.8"/><circle cx="315" cy="-10" r="2.2"/><circle cx="590" cy="30" r="1.6"/><circle cx="815" cy="-5" r="2.4"/><circle cx="1030" cy="42" r="1.8"/>
-  </g>
-  <g class="petal1">
-    <ellipse cx="980" cy="18" rx="4.5" ry="2.6" fill="#f3c5d1"/>
-    <ellipse cx="760" cy="64" rx="3.8" ry="2.2" fill="#e9b2c1"/>
-    <ellipse cx="520" cy="22" rx="4.2" ry="2.4" fill="#f3c5d1"/>
-  </g>
-  <g class="petal2">
-    <ellipse cx="1110" cy="42" rx="4.2" ry="2.5" fill="#f6d2dc"/>
-    <ellipse cx="890" cy="10" rx="3.6" ry="2.1" fill="#e9b2c1"/>
-    <ellipse cx="340" cy="55" rx="4.0" ry="2.3" fill="#f3c5d1"/>
-  </g>
+  <!-- Mid-Ground Ink Mountain Ridge -->
+  <path d="M0 304 C 180 256, 360 290, 560 272 C 710 258, 815 290, 912 326 L 912 360 L 0 360 Z" fill="url(#mtMid)"/>
+  <path d="M0 304 C 180 256, 360 290, 560 272 C 710 258, 815 290, 912 326" stroke="#7fa9a8" stroke-opacity="0.28" stroke-width="1"/>
 
-  <!-- Editorial Typography & Cinnabar Seal -->
-  <text x="86" y="102" fill="#c8b08a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="3.5">SHANGHAI UNIVERSITY · UTSEUS · INFORMATION ENGINEERING</text>
-
-  <text x="84" y="168" fill="#efeae0" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="500" letter-spacing="2">Hengyan Liu</text>
-  <text x="436" y="165" fill="#c4beb2" font-family="'Songti SC', 'Noto Serif SC', Georgia, serif" font-size="34" letter-spacing="8">刘恒言</text>
-
-  <!-- Carved Cinnabar Stone Seal (恒言) -->
-  <g transform="translate(592, 134) rotate(-2)">
-    <rect width="34" height="34" rx="2" fill="#b83b2d"/>
-    <rect x="2.5" y="2.5" width="29" height="29" stroke="#f5efe4" stroke-opacity="0.7" stroke-width="1"/>
-    <text x="17" y="15.5" text-anchor="middle" fill="#f5efe4" font-family="'Songti SC', serif" font-size="11.5" font-weight="bold">恒</text>
-    <text x="17" y="28.5" text-anchor="middle" fill="#f5efe4" font-family="'Songti SC', serif" font-size="11.5" font-weight="bold">言</text>
+  <!-- Ma Yuan / Guo Xi Gnarled Calligraphic Cliffside Ink Pine (苍劲曲干古松) -->
+  <g transform="translate(1078, 354)">
+    <path d="M12 6 C 8 -28, 22 -64, 4 -98 C -10 -124, -44 -138, -74 -134 M4 -94 C 24 -116, 48 -124, 72 -118 M10 -56 C -16 -68, -42 -66, -64 -58 M12 -46 C 32 -60, 52 -58, 70 -50" stroke="#1b262c" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 6 C 8 -28, 22 -64, 4 -98 C -10 -124, -44 -138, -74 -134 M4 -94 C 24 -116, 48 -124, 72 -118" stroke="#cdb78f" stroke-opacity="0.38" stroke-width="1.1" stroke-linecap="round"/>
+    <g>
+      <path d="M-92 -134 C -86 -146, -66 -150, -52 -142 C -38 -150, -18 -144, -14 -134 C -28 -128, -76 -128, -92 -134 Z" fill="#101c22" stroke="#9cc0be" stroke-opacity="0.36" stroke-width="0.8"/>
+      <path d="M-86 -136 C -72 -146, -42 -148, -22 -136" stroke="#edf4f7" stroke-opacity="0.65" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M-28 -108 C -20 -122, 6 -128, 28 -120 C 48 -128, 76 -122, 86 -112 C 66 -104, -6 -102, -28 -108 Z" fill="#0d171c" stroke="#9cc0be" stroke-opacity="0.34" stroke-width="0.8"/>
+      <path d="M-18 -112 C 6 -124, 52 -124, 78 -114" stroke="#edf4f7" stroke-opacity="0.58" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M-80 -58 C -70 -70, -48 -72, -32 -64 C -18 -70, -2 -64, 4 -56 C -16 -50, -62 -50, -80 -58 Z" fill="#0f1b21" stroke="#9cc0be" stroke-opacity="0.3" stroke-width="0.8"/>
+      <path d="M-72 -60 C -54 -69, -24 -68, -4 -58" stroke="#e4eef2" stroke-opacity="0.5" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M14 -50 C 26 -62, 52 -64, 72 -54 C 84 -58, 98 -52, 102 -44 C 82 -38, 30 -40, 14 -50 Z" fill="#0d171c" stroke="#9cc0be" stroke-opacity="0.3" stroke-width="0.8"/>
+      <path d="M24 -52 C 44 -61, 72 -58, 94 -46" stroke="#e4eef2" stroke-opacity="0.48" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
   </g>
 
-  <line x1="86" y1="196" x2="112" y2="196" stroke="#b83b2d" stroke-width="2"/>
-  <text x="124" y="201" fill="#c8b08a" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16.5" letter-spacing="0.4">Refusing the illusion of hindsight — tracing causal textures &amp; generative order beneath the noise.</text>
+  <!-- Gliding Luminous Red-Crowned Sumi Cranes (Nested <g> so CSS transform composes cleanly!) -->
+  <g transform="translate(810, 82)">
+    <g class="craneGlide">
+      <path d="M-13 0 Q-2 -2 13 2 M-2 0 Q3 -10 12 -8 M-2 0 Q-6 -9 -13 -6" stroke="#f5f0e4" stroke-width="1.65" stroke-linecap="round"/>
+      <circle cx="-12" cy="-0.4" r="1.4" fill="#c44d3e"/>
+      <g transform="translate(48, 22) scale(0.78)">
+        <path d="M-13 0 Q-2 -2 13 2 M-2 0 Q3 -10 12 -8 M-2 0 Q-6 -9 -13 -6" stroke="#dce6ec" stroke-width="1.55" stroke-linecap="round"/>
+        <circle cx="-12" cy="-0.4" r="1.3" fill="#c44d3e"/>
+      </g>
+    </g>
+  </g>
 
-  <text x="86" y="244" fill="#9c968b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" letter-spacing="1.2">GENERATIVE RECSYS (ONEREC)  ·  CAUSAL WAVELET RISK ML  ·  OPTIMIZATION  ·  UNIX SYSTEMS</text>
+  <!-- Animated Snowflakes & Desaturated Sakura Petals -->
+  <g class="snowA" fill="#e6f0f4">
+    <circle cx="160" cy="0" r="1.9"/><circle cx="385" cy="48" r="1.6"/><circle cx="660" cy="18" r="2.1"/><circle cx="840" cy="60" r="1.7"/><circle cx="1050" cy="28" r="1.8"/>
+  </g>
+  <g class="snowB" fill="#ffffff">
+    <circle cx="82" cy="24" r="1.5"/><circle cx="290" cy="-8" r="2.0"/><circle cx="530" cy="36" r="1.5"/><circle cx="775" cy="6" r="2.1"/><circle cx="1140" cy="40" r="1.6"/>
+  </g>
+  <g class="petalA">
+    <ellipse cx="1020" cy="24" rx="4.2" ry="2.2" fill="#e6bfc9"/>
+    <ellipse cx="790" cy="62" rx="3.6" ry="2.0" fill="#d9abb8"/>
+    <ellipse cx="480" cy="28" rx="3.9" ry="2.1" fill="#e6bfc9"/>
+  </g>
 
-  <!-- Subtle Bottom Snowdrift Rim -->
-  <path d="M0 306 Q 280 294, 580 304 T 1200 298 L 1200 320 L 0 320 Z" fill="#e6ecf2" fill-opacity="0.14"/>
+  <!-- Museum Editorial Typography & Muted Vermilion Stone Seal -->
+  <text x="76" y="96" fill="#7fa9a8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="3.6">SHANGHAI UNIVERSITY · UTSEUS · INFORMATION ENGINEERING</text>
+
+  <text x="74" y="168" fill="#efeae0" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="500" letter-spacing="2">Hengyan Liu</text>
+  <text x="434" y="164" fill="#c7c1b5" font-family="'Songti SC', 'Noto Serif SC', Georgia, serif" font-size="34" letter-spacing="8">刘恒言</text>
+
+  <g transform="translate(592, 132) rotate(-2)">
+    <rect width="34" height="34" rx="2" fill="#9e443b"/>
+    <rect x="2.5" y="2.5" width="29" height="29" stroke="#f2ece1" stroke-opacity="0.72" stroke-width="0.95"/>
+    <text x="17" y="15.5" text-anchor="middle" fill="#f2ece1" font-family="'Songti SC', serif" font-size="11.5" font-weight="bold">恒</text>
+    <text x="17" y="28.5" text-anchor="middle" fill="#f2ece1" font-family="'Songti SC', serif" font-size="11.5" font-weight="bold">言</text>
+  </g>
+
+  <line x1="76" y1="202" x2="108" y2="202" stroke="#7fa9a8" stroke-width="1.8"/>
+  <text x="120" y="207" fill="#cdb78f" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16.5" letter-spacing="0.4">Refusing the illusion of hindsight — tracing causal textures &amp; rational order beneath the noise.</text>
+
+  <text x="76" y="252" fill="#8ea4ae" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.4">CAUSAL WAVELET RISK ML  ·  TBM QUANTITATIVE DECISION  ·  OPTIMIZATION  ·  UNIX &amp; DSP</text>
+
+  <!-- Quiet Foreground Snow Rim -->
+  <path d="M0 345 Q 320 332, 640 344 T 1200 336 L 1200 360 L 0 360 Z" fill="#d9e8ec" fill-opacity="0.14"/>
 </svg>

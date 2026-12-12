@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="1200" height="205" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1200" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090f15"/>
+      <stop offset="50%" stop-color="#0f1922"/>
+      <stop offset="100%" stop-color="#090f15"/>
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7fa9a8" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#7fa9a8" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#cdb78f" stop-opacity="0.78"/>
+      <stop offset="85%" stop-color="#7fa9a8" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#7fa9a8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .waveRun { stroke-dasharray: 220 40; animation: wShift 9s linear infinite; }
+      @keyframes wShift {
+        from { stroke-dashoffset: 520; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="205" rx="12" fill="url(#cardBg)"/>
+  <rect x="8" y="8" width="1184" height="189" rx="8" stroke="#7fa9a8" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- 4 Curated Monograph Pillars (NO internships!) -->
+  <g font-family="Georgia, 'Songti SC', serif">
+    <!-- Col 1: Academic Standing -->
+    <g transform="translate(46, 52)">
+      <text fill="#7fa9a8" font-family="ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="2">I · ACADEMICS</text>
+      <text y="38" fill="#efeae0" font-size="30" font-weight="500">3.67<tspan fill="#cdb78f" font-size="18" font-style="italic"> / 4.0</tspan></text>
+      <text y="66" fill="#c7c1b5" font-size="13">Comprehensive Rank 4 / 149 (Top 2.7%)</text>
+      <text y="88" fill="#82949e" font-size="12">49 / 87 courses at full 4.0 · Avg 89.53</text>
+    </g>
+
+    <!-- Col 2: First-Author Publication -->
+    <g transform="translate(342, 52)">
+      <text fill="#7fa9a8" font-family="ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="2">II · PUBLICATION</text>
+      <text y="38" fill="#efeae0" font-size="30" font-weight="500">Risks<tspan fill="#cdb78f" font-size="17" font-style="italic"> Q1</tspan></text>
+      <text y="66" fill="#c7c1b5" font-size="13">First Author · CiteScore Q1 / JCR Q2</text>
+      <text y="88" fill="#82949e" font-size="12">Causal Wavelet Spillover · CW = 4.83</text>
+    </g>
+
+    <!-- Col 3: Invention Patent -->
+    <g transform="translate(638, 52)">
+      <text fill="#7fa9a8" font-family="ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="2">III · INVENTION</text>
+      <text y="38" fill="#efeae0" font-size="30" font-weight="500">1st<tspan fill="#cdb78f" font-size="17" font-style="italic"> Inventor</tspan></text>
+      <text y="66" fill="#c7c1b5" font-size="13">CNIPA Patent · CN 202611087108.8</text>
+      <text y="88" fill="#82949e" font-size="12">Highway Tunnel TBM Quantitative Decision</text>
+    </g>
+
+    <!-- Col 4: National Honors -->
+    <g transform="translate(934, 52)">
+      <text fill="#7fa9a8" font-family="ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="2">IV · DISTINCTIONS</text>
+      <text y="38" fill="#efeae0" font-size="30" font-weight="500">Top 15<tspan fill="#cdb78f" font-size="17" font-style="italic"> Nat'l</tspan></text>
+      <text y="66" fill="#c7c1b5" font-size="13">National Endeavor · BYD Scholarship</text>
+      <text y="88" fill="#82949e" font-size="12">Chia Tai 1st Prize · 2026 MCM HM</text>
+    </g>
+  </g>
+
+  <!-- Subtle Vertical Hairlines -->
+  <g stroke="#7fa9a8" stroke-opacity="0.18" stroke-width="1">
+    <line x1="306" y1="36" x2="306" y2="146"/>
+    <line x1="602" y1="36" x2="602" y2="146"/>
+    <line x1="898" y1="36" x2="898" y2="146"/>
+  </g>
+
+  <!-- Subtle Live-Animated Causal Wavelet Signature Curve Along Bottom -->
+  <path class="waveRun" d="M28 176 Q 110 164, 190 176 T 350 176 T 510 170 T 670 180 T 830 172 T 990 178 T 1172 175" stroke="url(#waveStroke)" stroke-width="1.4" fill="none"/>
+</svg>

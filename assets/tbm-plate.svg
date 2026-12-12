@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 225" width="1200" height="225" fill="none">
+  <defs>
+    <linearGradient id="tbmBg" x1="0" y1="0" x2="1200" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080e14"/>
+      <stop offset="50%" stop-color="#0f1922"/>
+      <stop offset="100%" stop-color="#080e14"/>
+    </linearGradient>
+    <linearGradient id="barCeladon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4a6f8a"/>
+      <stop offset="100%" stop-color="#7fa9a8"/>
+    </linearGradient>
+    <linearGradient id="barGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8c6d42"/>
+      <stop offset="100%" stop-color="#cdb78f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="225" rx="12" fill="url(#tbmBg)"/>
+  <rect x="8" y="8" width="1184" height="209" rx="8" stroke="#7fa9a8" stroke-opacity="0.24" stroke-width="1"/>
+
+  <text x="36" y="38" fill="#7fa9a8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.6">FIRST-INVENTOR PATENT · CN 202611087108.8 · HIGHWAY TUNNEL TBM ADAPTABILITY CORRECTION</text>
+
+  <!-- Panel 1: 3-Constraint Quantitative Correction Architecture -->
+  <g transform="translate(36, 58)">
+    <text fill="#cdb78f" font-family="Georgia, serif" font-size="13.5">Special Constraint Pathways</text>
+
+    <rect y="18" width="146" height="32" rx="4" fill="#12212c" stroke="#7fa9a8" stroke-opacity="0.45"/>
+    <text x="10" y="38" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">Flatness (H/W &lt; 0.8)</text>
+
+    <rect y="60" width="146" height="32" rx="4" fill="#12212c" stroke="#7fa9a8" stroke-opacity="0.45"/>
+    <text x="10" y="80" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">Slope (i &gt; 3%)</text>
+
+    <rect y="102" width="146" height="32" rx="4" fill="#12212c" stroke="#7fa9a8" stroke-opacity="0.45"/>
+    <text x="10" y="122" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">Detached Lining</text>
+
+    <path d="M148 34 H182 M148 76 H182 M148 118 H182" stroke="#7fa9a8" stroke-opacity="0.6" stroke-width="1"/>
+
+    <rect x="184" y="18" width="150" height="116" rx="4" fill="#13222d" stroke="#cdb78f" stroke-opacity="0.48"/>
+    <text x="259" y="42" text-anchor="middle" fill="#cdb78f" font-family="ui-monospace, Menlo, monospace" font-size="11">3D Corrected Model</text>
+    <text x="259" y="66" text-anchor="middle" fill="#ece8de" font-family="Georgia, serif" font-style="italic" font-size="12">F_shape · F_lining → S_D</text>
+    <text x="259" y="88" text-anchor="middle" fill="#ece8de" font-family="Georgia, serif" font-style="italic" font-size="12">F_slope (traction) → S_C</text>
+    <line x1="202" y1="102" x2="316" y2="102" stroke="#7fa9a8" stroke-opacity="0.25"/>
+    <text x="259" y="120" text-anchor="middle" fill="#9e443b" font-family="ui-monospace, Menlo, monospace" font-size="10">Hard Elimination &lt; 4.0</text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="400" y1="52" x2="400" y2="198" stroke="#7fa9a8" stroke-opacity="0.18"/>
+
+  <!-- Panel 2: Empirical Risk Underestimation Revealed (Jiajinshan H/W=0.61 vs KK H/W=0.78) -->
+  <g transform="translate(426, 58)">
+    <text fill="#cdb78f" font-family="Georgia, serif" font-size="13.5">S_D Score Correction (Jiajinshan Pilot, H/W = 0.61)</text>
+    <text y="16" fill="#82949e" font-family="ui-monospace, Menlo, monospace" font-size="9.5">Existing methods underestimated shielded TBM risk by 23.5% – 54.5%</text>
+
+    <!-- Open-Face TBM: 5.20 -> 4.42 (-15.0%, Selected) -->
+    <text y="46" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">Open-Face TBM</text>
+    <rect x="116" y="35" width="118" height="12" rx="2" fill="#182a35"/>
+    <rect x="116" y="35" width="100" height="12" rx="2" fill="url(#barCeladon)"/>
+    <text x="282" y="45" fill="#9cc0be" font-family="ui-monospace, Menlo, monospace" font-size="10.2">4.42 (-15.0% · Optimal)</text>
+
+    <!-- Single-Shield TBM: 6.80 -> 4.08 (-40.0%) -->
+    <text y="82" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">Single-Shield</text>
+    <rect x="116" y="71" width="154" height="12" rx="2" fill="#182a35"/>
+    <rect x="116" y="71" width="92" height="12" rx="2" fill="url(#barGold)"/>
+    <text x="282" y="81" fill="#cdb78f" font-family="ui-monospace, Menlo, monospace" font-size="10.2">4.08 (-40.0%)</text>
+
+    <!-- Double-Shield TBM: 6.50 -> 2.96 (-54.5%, Eliminated < 4.0) -->
+    <text y="118" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">Double-Shield</text>
+    <rect x="116" y="107" width="147" height="12" rx="2" fill="#182a35"/>
+    <rect x="116" y="107" width="67" height="12" rx="2" fill="#9e443b"/>
+    <text x="282" y="117" fill="#d98982" font-family="ui-monospace, Menlo, monospace" font-size="10.2">2.96 (-54.5% · Eliminated)</text>
+
+    <!-- Threshold line at 4.0 (x = 116 + 90.6 = 206.6) -->
+    <line x1="207" y1="28" x2="207" y2="132" stroke="#9e443b" stroke-dasharray="3 3" stroke-width="1"/>
+    <text x="182" y="144" fill="#9e443b" font-family="ui-monospace, Menlo, monospace" font-size="9">Threshold = 4.0</text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="876" y1="52" x2="876" y2="198" stroke="#7fa9a8" stroke-opacity="0.18"/>
+
+  <!-- Panel 3: Factor Sensitivity Indices S_I -->
+  <g transform="translate(902, 58)">
+    <text fill="#cdb78f" font-family="Georgia, serif" font-size="13.5">Sensitivity Index S_I</text>
+    <text y="16" fill="#82949e" font-family="ui-monospace, Menlo, monospace" font-size="9.5">Double-Shield TBM · ±20% Perturbation</text>
+
+    <text y="48" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">F_lining</text>
+    <rect x="74" y="37" width="164" height="12" rx="2" fill="url(#barGold)"/>
+    <text x="246" y="47" fill="#cdb78f" font-family="ui-monospace, Menlo, monospace" font-size="11">0.91</text>
+
+    <text y="84" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">F_shape</text>
+    <rect x="74" y="73" width="153" height="12" rx="2" fill="url(#barCeladon)"/>
+    <text x="235" y="83" fill="#9cc0be" font-family="ui-monospace, Menlo, monospace" font-size="11">0.85</text>
+
+    <text y="120" fill="#ece8de" font-family="ui-monospace, Menlo, monospace" font-size="10.5">F_slope</text>
+    <rect x="74" y="109" width="58" height="12" rx="2" fill="#3a5668"/>
+    <text x="140" y="119" fill="#8ea4ae" font-family="ui-monospace, Menlo, monospace" font-size="11">0.32</text>
+
+    <text y="144" fill="#82949e" font-family="ui-monospace, Menlo, monospace" font-size="9">Validated on Georgia KK (15.08m) &amp; Jiajinshan (7.9m)</text>
+  </g>
+</svg>
