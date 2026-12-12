@@ -1,17 +1,17 @@
 <p align="center">
-  <a href="https://lawhayee-bit.github.io">
+  <a href="https://lawhayee-bit.github.io/hengyan-portfolio/">
     <img src="assets/hero-banner.svg" width="100%" alt="Hengyan Liu (刘恒言) · Information Engineering · Shanghai University"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://lawhayee-bit.github.io">
+  <a href="https://lawhayee-bit.github.io/hengyan-portfolio/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1300&color=B83B2D&center=true&vCenter=true&width=720&lines=Generative+Recommendation+%C2%B7+OneRec+(Recall%4020+%2B12%25);Causal+Multiscale+Wavelet+Risk+Learning+%C2%B7+CiteScore+Q1;Stochastic+Optimization+%C2%B7+MILP+%E2%88%A9+Monte+Carlo+%E2%88%A9+Sobol;Trilingual+Engineer+%C2%B7+Mandarin+%C2%B7+English+(IELTS+7.0)+%C2%B7+Fran%C3%A7ais+(B1)" alt="Research & Engineering Focus"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://lawhayee-bit.github.io"><img src="https://img.shields.io/badge/Interactive_Portfolio-B83B2D?style=for-the-badge&logo=githubpages&logoColor=white" alt="Interactive Portfolio"/></a>
+  <a href="https://lawhayee-bit.github.io/hengyan-portfolio/"><img src="https://img.shields.io/badge/Interactive_Portfolio-B83B2D?style=for-the-badge&logo=githubpages&logoColor=white" alt="Interactive Portfolio"/></a>
   <a href="https://doi.org/10.3390/risks14060129"><img src="https://img.shields.io/badge/Risks_2026_(Q1)-1F242D?style=for-the-badge&logo=doi&logoColor=C8B08A" alt="Risks 2026 DOI"/></a>
   <a href="https://github.com/lawhayee-bit"><img src="https://img.shields.io/badge/GitHub-11151C?style=for-the-badge&logo=github&logoColor=EEE8DB" alt="GitHub"/></a>
   <a href="mailto:hengyan@shu.edu.cn"><img src="https://img.shields.io/badge/hengyan%40shu.edu.cn-8A6B3D?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
@@ -47,13 +47,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://lawhayee-bit.github.io/#projects"><img src="assets/chia_heatmap.jpg" width="100%" alt="Emotion-Driven Consumer Analytics Heatmap"/></a>
+      <a href="https://lawhayee-bit.github.io/hengyan-portfolio/#projects"><img src="assets/chia_heatmap.jpg" width="100%" alt="Emotion-Driven Consumer Analytics Heatmap"/></a>
       <br><br>
       <b>01 · Emotion-Driven Consumer Analytics</b> <sub>(National 1st Prize · Top 15)</sub>
       <br><sub>Multi-platform CVAW Valence–Arousal NLP, 16-district stratified PPS survey (<code>N=795</code>, <code>KMO=0.95</code>), K-Prototypes clustering (<code>CH=188.85</code>), and JAR penalty analysis adopted by New Hope Meihao Food.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://lawhayee-bit.github.io/#projects"><img src="assets/mcm_mc.jpg" width="100%" alt="2026 MCM Monte Carlo Performance Profiles"/></a>
+      <a href="https://lawhayee-bit.github.io/hengyan-portfolio/#projects"><img src="assets/mcm_mc.jpg" width="100%" alt="2026 MCM Monte Carlo Performance Profiles"/></a>
       <br><br>
       <b>02 · Earth–Moon Hybrid Logistics MILP</b> <sub>(2026 MCM Honorable Mention)</sub>
       <br><sub>Annual discrete MILP &amp; ε-constraint Pareto optimization for 100M metric tons lunar settlement (<code>α* = 0.92</code> tether backbone), 300-run Monte Carlo, Sobol global sensitivity, CVaR &amp; 98% closed-loop water LP.</sub>
@@ -98,7 +98,7 @@
 </p>
 
 <p align="center">
-  <a href="https://lawhayee-bit.github.io">
+  <a href="https://lawhayee-bit.github.io/hengyan-portfolio/">
     <img src="assets/footer-banner.svg" width="100%" alt="Lakeside Snow Pavilion & Solitary Ink Skiff — lawhayee-bit"/>
   </a>
 </p>
