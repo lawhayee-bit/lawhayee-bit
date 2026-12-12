@@ -14,8 +14,8 @@
       .bob { animation: boatBob 5s ease-in-out infinite; }
       .flicker { animation: fireFlicker 3.5s ease-in-out infinite; }
       @keyframes boatBob {
-        0%, 100% { transform: translate(760px, 118px) rotate(-1deg); }
-        50% { transform: translate(752px, 114px) rotate(1.2deg); }
+        0%, 100% { transform: translate(965px, 118px) rotate(-1deg); }
+        50% { transform: translate(955px, 114px) rotate(1.2deg); }
       }
       @keyframes fireFlicker {
         0%, 100% { opacity: 0.8; }
@@ -28,7 +28,7 @@
   <line x1="0" y1="108" x2="1200" y2="108" stroke="#c3d4e2" stroke-opacity="0.22" stroke-width="1"/>
 
   <!-- Lakeside Snow Pavilion (湖心雪亭 · 温酒对酌) -->
-  <g transform="translate(360, 108)">
+  <g transform="translate(215, 108)">
     <!-- Warm wine hearth glow + lake reflection -->
     <circle class="flicker" cx="0" cy="-18" r="46" fill="url(#hearth)"/>
     <ellipse cx="0" cy="18" rx="38" ry="12" fill="url(#hearth)" opacity="0.65"/>
