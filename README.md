@@ -35,7 +35,7 @@
 ## ◈ Publications & Patents
 
 - **Public-Data Causal Multiscale Wavelet Spillover Learning for Stock Index Volatility Forecasting and Risk Early Warning**
-  <br>**Hengyan Liu**, Yisu Shen, Aiping Jiang\* · ***Risks* 2026, 14(6), 129** (CiteScore Q1 · JCR Q2 · Published June 2026) · [DOI](https://doi.org/10.3390/risks14060129)
+  <br>**Hengyan Liu**, Yisu Shen, Aiping Jiang\* · ***Risks* 2026, 14(6), 129** (CiteScore Q1 · JCR Q2 · Published June 2026) · [Paper (DOI)](https://doi.org/10.3390/risks14060129) · [Code (`5★`)](https://github.com/lawhayee-bit/volatility-wavelet-spillover)
   <br><sub>Strict walk-forward 3-level Symlet-4 causal SWT + 126 cross-index spillover features over 2,513 out-of-sample days (S&P 500, Nasdaq-100, DJIA); Clark–West `CW = 4.83 (p < 0.001)`, early-warning PR-AUC `0.478 → 0.593`.</sub>
 - **A Differentiated Evaluation and Quantitative Decision-Making Method for Highway Tunnel TBM Excavation** (*一种公路隧道 TBM 掘进的差异化评价与量化决策方法*)
   <br>**First Inventor** · CNIPA Invention Patent Application No. **`CN 202611087108.8`** (Accepted Jul 2026)
